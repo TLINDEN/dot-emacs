@@ -82,7 +82,7 @@
   (add-hook 'org-present-after-navigate-functions 'tvd/org-present-prepare-slide)
 
   (define-key org-present-mode-keymap (kbd "q") 'org-present-quit)
-  (define-key org-present-mode-keymap (kbd "<home>") 'org-present-top)
+  (define-key org-present-mode-keymap (kbd "<home>") 'org-present-beginning)
   (define-key org-present-mode-keymap (kbd "<end>") 'org-present-end))
 
 (use-package visual-fill-column

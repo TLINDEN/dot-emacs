@@ -133,6 +133,8 @@
 (require 'init-org-present)
 (require 'init-outline)
 (require 'init-markdown)
+(require 'init-elvish)
+(require 'init-typst)
 (require 'init-editorconfig)
 (require 'init-flymake)
 
