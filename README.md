@@ -1,3 +1,6 @@
+> [!CAUTION]                                                                           
+> This software is now being maintained on [Codeberg](https://codeberg.org/scip/dot-emacs/).
+
 # My Personal Emacs Configuration
 
 This is my personal emacs configuration.  It is more than 20 years old

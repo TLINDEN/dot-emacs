@@ -1,3 +1,0 @@
-- play with embark: https://karthinks.com/software/fifteen-ways-to-use-embark/
-- Check smart-forward
-- Check smart-jump
